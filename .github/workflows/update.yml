@@ -30,6 +30,7 @@ jobs:
           ICECAT_USER: ${{ secrets.ICECAT_USER }}
           ICECAT_PASS: ${{ secrets.ICECAT_PASS }}
           ICECAT_APP_KEY: ${{ secrets.ICECAT_APP_KEY }}
+          MEGASTORE_CSV_URL: ${{ secrets.MEGASTORE_CSV_URL }}
 
       - name: Commit y push si hay cambios
         run: |
