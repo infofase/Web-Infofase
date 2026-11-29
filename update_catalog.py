@@ -20,7 +20,7 @@ from urllib.error import URLError, HTTPError
 from urllib.parse import urlencode
 from datetime import datetime
 
-CSV_URL        = "https://infofase.com/tienda/megastore.csv"
+CSV_URL        = os.environ.get("MEGASTORE_CSV_URL") or "https://infofase.com/tienda/megastore.csv"  # URL con token: secreto de GitHub, no escribirla aqui
 BINARY_CSV_URL = os.environ.get('BINARY_CSV_URL', '')  # URL del CSV de Binary Canarias
 TEMPLATE  = "template.html" if os.path.exists("template.html") else "index.html"
 OUTPUT    = "index.html"
@@ -47,7 +47,7 @@ def log(msg):
 
 # ── CSV download ──────────────────────────────────────────────
 def download_csv():
-    log(f"Descargando {CSV_URL}")
+    log(f"Descargando {CSV_URL.split('?')[0]}")  # sin query: el token no debe acabar en update.log
     # UA de navegador: el servidor devuelve 403 al UA "Infofase-Bot/3.0" (desde 23/11/2026)
     req = Request(CSV_URL, headers={
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
