@@ -166297,3 +166297,32 @@
 [2026-12-10 19:01:04]   index.html: 41.3MB | tienda: 11987 | Apple: 364
 [2026-12-10 19:01:04] Completado OK
 [2026-12-10 19:01:04] ==================================================
+[2026-12-10 20:00:53] ==================================================
+[2026-12-10 20:00:53] Infofase catalog updater v3 — con imágenes Icecat
+[2026-12-10 20:00:53]   Cache: 1868 con imagen | 3048 sin imagen (no se reintentarán) | total 4916
+[2026-12-10 20:00:53] Descargando https://infofase.com/tienda/megastore.csv
+[2026-12-10 20:00:54]   CSV: 507KB (utf-8-sig)
+[2026-12-10 20:00:54]   Delimitador CSV detectado: ';'
+[2026-12-10 20:00:55]   DIAG HTTP 404 [hp|d31v7at]: {"StatusCode":15,"Code":404,"Error":"Not Found","Message":"Products datasheet is not yet released"}
+[2026-12-10 20:00:55]   DIAG Icecat [asus|90nr0r61-m007y0]: HTTP 200 | keys=['msg', 'data'] | code=—
+[2026-12-10 20:00:56]   DIAG Icecat [asus|90nr0kt1-m00ns0]: HTTP 200 | keys=['msg', 'data'] | code=—
+[2026-12-10 20:00:56]   DIAG Icecat [samsung|np764bjg-kg1es]: HTTP 200 | keys=['msg', 'data'] | code=—
+[2026-12-10 20:00:56]   Procesados: 2896 | descartados: 395
+[2026-12-10 20:00:56]   Imágenes: 1383 con imagen | 960 sin imagen | 553 Apple (skip)
+[2026-12-10 20:00:56]   Icecat: 5 productos NUEVOS consultados en esta ejecución
+[2026-12-10 20:00:56]   Cache: 2338 productos servidos desde cache
+[2026-12-10 20:00:56]   Megastore portátiles Apple a mezclar en tienda: 127
+[2026-12-10 20:00:56]   Binary CSV local (binary.csv): 3024KB (latin-1)
+[2026-12-10 20:00:58]   Binary: 11869 productos cargados | 1691 descartados (cat. no IT) | 315 sin precio
+[2026-12-10 20:00:58]   Tienda: 11869 Binary + 123 Apple/Mega = 11992 total
+[2026-12-10 20:00:58]   Cache guardado: 4921 entradas
+[2026-12-10 20:00:59]   Modo: web integrada (_TG)
+[2026-12-10 20:01:02]   Tienda: navegación por familias inyectada
+[2026-12-10 20:01:03]   Tienda: patch unidades inyectado (11932 prods con stock/transito)
+[2026-12-10 20:01:03]   ZA: 3291 entradas en CSV para cruzar con Zona Apple
+[2026-12-10 20:01:03]   ZA: 593 productos Apple en catálogo
+[2026-12-10 20:01:03]   ZA: 363/593 actualizados | 230 sin match en CSV
+[2026-12-10 20:01:03]   ZA: patch unidades inyectado (296 prods con stock/transito)
+[2026-12-10 20:01:04]   index.html: 41.3MB | tienda: 11992 | Apple: 363
+[2026-12-10 20:01:04] Completado OK
+[2026-12-10 20:01:04] ==================================================
