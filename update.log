@@ -170735,3 +170735,28 @@
 [2026-12-18 06:01:14]   index.html: 41.3MB | tienda: 11988 | Apple: 362
 [2026-12-18 06:01:14] Completado OK
 [2026-12-18 06:01:14] ==================================================
+[2026-12-18 07:00:52] ==================================================
+[2026-12-18 07:00:52] Infofase catalog updater v3 — con imágenes Icecat
+[2026-12-18 07:00:52]   Cache: 1876 con imagen | 3054 sin imagen (no se reintentarán) | total 4930
+[2026-12-18 07:00:52] Descargando https://infofase.com/tienda/megastore.csv
+[2026-12-18 07:00:53]   CSV: 505KB (utf-8-sig)
+[2026-12-18 07:00:53]   Delimitador CSV detectado: ';'
+[2026-12-18 07:00:53]   Procesados: 2895 | descartados: 394
+[2026-12-18 07:00:53]   Imágenes: 1383 con imagen | 957 sin imagen | 555 Apple (skip)
+[2026-12-18 07:00:53]   Icecat: sin productos nuevos — no se realizaron consultas
+[2026-12-18 07:00:53]   Cache: 2340 productos servidos desde cache
+[2026-12-18 07:00:53]   Megastore portátiles Apple a mezclar en tienda: 121
+[2026-12-18 07:00:53]   Binary CSV local (binary.csv): 3024KB (latin-1)
+[2026-12-18 07:00:54]   Binary: 11869 productos cargados | 1691 descartados (cat. no IT) | 315 sin precio
+[2026-12-18 07:00:54]   Tienda: 11869 Binary + 119 Apple/Mega = 11988 total
+[2026-12-18 07:00:55]   Cache guardado: 4930 entradas
+[2026-12-18 07:00:55]   Modo: web integrada (_TG)
+[2026-12-18 07:00:57]   Tienda: navegación por familias inyectada
+[2026-12-18 07:00:57]   Tienda: patch unidades inyectado (11922 prods con stock/transito)
+[2026-12-18 07:00:57]   ZA: 3289 entradas en CSV para cruzar con Zona Apple
+[2026-12-18 07:00:57]   ZA: 593 productos Apple en catálogo
+[2026-12-18 07:00:57]   ZA: 362/593 actualizados | 231 sin match en CSV
+[2026-12-18 07:00:57]   ZA: patch unidades inyectado (279 prods con stock/transito)
+[2026-12-18 07:00:58]   index.html: 41.3MB | tienda: 11988 | Apple: 362
+[2026-12-18 07:00:58] Completado OK
+[2026-12-18 07:00:58] ==================================================
