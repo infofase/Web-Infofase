@@ -172842,3 +172842,31 @@
 [2026-12-21 18:01:30]   index.html: 41.3MB | tienda: 11987 | Apple: 356
 [2026-12-21 18:01:30] Completado OK
 [2026-12-21 18:01:30] ==================================================
+[2026-12-21 19:01:00] ==================================================
+[2026-12-21 19:01:00] Infofase catalog updater v3 — con imágenes Icecat
+[2026-12-21 19:01:00]   Cache: 1878 con imagen | 3060 sin imagen (no se reintentarán) | total 4938
+[2026-12-21 19:01:00] Descargando https://infofase.com/tienda/megastore.csv
+[2026-12-21 19:01:01]   CSV: 507KB (utf-8-sig)
+[2026-12-21 19:01:01]   Delimitador CSV detectado: ';'
+[2026-12-21 19:01:01]   DIAG Icecat [acer|dq.br5eb.001]: HTTP 200 | keys=['msg', 'data'] | code=—
+[2026-12-21 19:01:02]   DIAG Icecat [acer|dq.br5eb.007]: HTTP 200 | keys=['msg', 'data'] | code=—
+[2026-12-21 19:01:02]   DIAG Icecat [acer|dt.bv9eb.001]: HTTP 200 | keys=['msg', 'data'] | code=—
+[2026-12-21 19:01:02]   Procesados: 2897 | descartados: 396
+[2026-12-21 19:01:02]   Imágenes: 1390 con imagen | 962 sin imagen | 545 Apple (skip)
+[2026-12-21 19:01:02]   Icecat: 5 productos NUEVOS consultados en esta ejecución
+[2026-12-21 19:01:02]   Cache: 2347 productos servidos desde cache
+[2026-12-21 19:01:02]   Megastore portátiles Apple a mezclar en tienda: 120
+[2026-12-21 19:01:02]   Binary CSV local (binary.csv): 3024KB (latin-1)
+[2026-12-21 19:01:03]   Binary: 11869 productos cargados | 1691 descartados (cat. no IT) | 315 sin precio
+[2026-12-21 19:01:03]   Tienda: 11869 Binary + 118 Apple/Mega = 11987 total
+[2026-12-21 19:01:04]   Cache guardado: 4943 entradas
+[2026-12-21 19:01:04]   Modo: web integrada (_TG)
+[2026-12-21 19:01:06]   Tienda: navegación por familias inyectada
+[2026-12-21 19:01:06]   Tienda: patch unidades inyectado (11933 prods con stock/transito)
+[2026-12-21 19:01:06]   ZA: 3293 entradas en CSV para cruzar con Zona Apple
+[2026-12-21 19:01:06]   ZA: 593 productos Apple en catálogo
+[2026-12-21 19:01:06]   ZA: 356/593 actualizados | 237 sin match en CSV
+[2026-12-21 19:01:06]   ZA: patch unidades inyectado (305 prods con stock/transito)
+[2026-12-21 19:01:07]   index.html: 41.3MB | tienda: 11987 | Apple: 356
+[2026-12-21 19:01:07] Completado OK
+[2026-12-21 19:01:07] ==================================================
